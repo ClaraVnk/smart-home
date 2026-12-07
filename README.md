@@ -212,7 +212,7 @@ motion, sleeps 2 min after everyone leaves. YAML in [`dashboards/tablette.yaml`]
 |--------|----------|
 | [`dashboards/`](./dashboards) | `ui-lovelace.yaml` (main "Overview" + "Everything" views) and dedicated dashboards (energy, maintenance, showcase, tablet, Tesla, 3D printer). Mushroom + `card_mod`, glassmorphism, mobile-first. |
 | [`automations/`](./automations) | `automations.yaml`, `scripts.yaml`, `scenes.yaml`. |
-| [`packages/`](./packages) | Automations grouped by theme (per-room lighting, living-room climate, baby night light, recurring tasks, holiday/nanny modes, Nabaztag, notifications, zones…). |
+| [`packages/`](./packages) | Automations grouped by theme (per-room lighting, living-room climate, baby night light, recurring tasks, holiday/nanny modes, [Nabaztag](https://github.com/ClaraVnk/nabaztag), notifications, zones…). |
 | [`secrets.yaml.example`](./secrets.yaml.example) | The `!secret` keys referenced across the repo — fill in with your own values. |
 
 > 🔒 **Security:** every secret (tokens, passwords, domain, internal IPs, GPS coordinates)
